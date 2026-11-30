@@ -29,3 +29,7 @@ python3 tools/build.py
 ## Checks
 
 On every push, CI rebuilds `index.html` and fails if it differs from the committed one, then checks every local link.
+
+## License
+
+The code (`tools/`, `explainers/`, the page template) is [MIT](LICENSE). The photos, resume, videos and write-ups are mine and not covered by that license.
