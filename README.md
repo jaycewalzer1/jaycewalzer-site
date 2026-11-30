@@ -32,4 +32,4 @@ On every push, CI rebuilds `index.html` and fails if it differs from the committ
 
 ## License
 
-The code (`tools/`, `explainers/`, the page template) is [MIT](LICENSE). The photos, resume, videos and write-ups are mine and not covered by that license.
+The code (`tools/`, `explainers/`, the page template) is [MIT](LICENSE). The photos, resume, videos and write-ups are not covered by it; photos credited on the page keep their own Creative Commons licenses.
