@@ -155,6 +155,17 @@
       ],
       "hook": "A dashboard that cuts images to the beat as a seamless loop. In the demo every cut landed within 16 ms of the beat.",
       "featured": false
+    },
+    {
+      "slug": "fractal-shorts",
+      "name": "Fractal Shorts Lab",
+      "tag": "zoom videos as an experiment",
+      "when": "2026",
+      "links": [
+        "https://github.com/jaycewalzer1/fractal-shorts-lab"
+      ],
+      "hook": "Fractal zoom Shorts run as an experiment: every video rendered from a logged spec, measured, and fed to a small model that picks the next batch. After nine measured videos, nothing beats guessing the average yet.",
+      "featured": false
     }
   ],
   "work": [
